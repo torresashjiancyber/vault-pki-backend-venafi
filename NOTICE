@@ -1,0 +1,64 @@
+NOTICE - Third Party Dependencies
+
+This project includes software developed by third parties, including dependencies
+licensed under the Mozilla Public License 2.0 (MPL-2.0).
+
+================================================================================
+
+MPL-2.0 Licensed Components (HashiCorp ecosystem)
+================================================================================
+
+This project depends on the following components licensed under MPL-2.0:
+
+HashiCorp Vault and Related Libraries:
+- github.com/hashicorp/vault/api
+- github.com/hashicorp/vault/sdk
+- github.com/hashicorp/go-hclog
+- github.com/hashicorp/go-plugin
+- github.com/hashicorp/go-retryablehttp
+- github.com/hashicorp/go-rootcerts
+- github.com/hashicorp/go-cleanhttp
+- github.com/hashicorp/go-multierror
+- github.com/hashicorp/go-version
+- github.com/hashicorp/yamux
+- github.com/hashicorp/hcl
+- github.com/hashicorp/go-metrics
+- github.com/hashicorp/go-immutable-radix
+- github.com/hashicorp/go-sockaddr
+- github.com/hashicorp/go-uuid
+- github.com/hashicorp/golang-lru
+- github.com/hashicorp/errwrap
+- github.com/hashicorp/go-kms-wrapping (v2 and entropy/v2)
+- github.com/hashicorp/go-secure-stdlib/* (multiple packages)
+
+MPL-2.0 Obligations:
+--------------------
+
+Under the Mozilla Public License 2.0, the following obligations apply:
+
+1. Source Code Availability:
+   The source code for these MPL-2.0 licensed components is available at:
+   https://github.com/hashicorp/
+
+2. License Notice Preservation:
+   This notice serves to inform users that this project incorporates MPL-2.0
+   licensed code. The full text of the MPL-2.0 license can be found at:
+   https://www.mozilla.org/en-US/MPL/2.0/
+
+3. Modifications:
+   Any modifications to MPL-2.0 licensed files must be made available under
+   the same MPL-2.0 license. This project uses these libraries as dependencies
+   without modification to their source code.
+
+4. Larger Work:
+   This project constitutes a "Larger Work" as defined by MPL-2.0 Section 1.7,
+   combining MPL-2.0 licensed components with other materials. The MPL-2.0
+   license applies only to the covered files from the HashiCorp components,
+   not to this project as a whole.
+
+For the complete list of dependencies and their versions, see go.mod and go.sum.
+
+For more information about MPL-2.0 compliance, see:
+https://www.mozilla.org/en-US/MPL/2.0/FAQ/
+
+================================================================================
